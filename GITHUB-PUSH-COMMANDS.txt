@@ -1,0 +1,25 @@
+🔗 GITHUB SETUP COMMANDS:
+
+Since you're authenticated as 'durayveon', here are the exact commands to run:
+
+# 1. Create GitHub repository (you'll need to do this manually)
+# Go to: https://github.com/new
+# Repository name: jet-lag-recovery-credit-repair
+# Description: Professional credit repair website with real results - Live at https://jet-lag-credit-repair.vercel.app
+# Visibility: Public
+# Don't initialize with README, .gitignore, or license
+
+# 2. After creating repository, run these commands:
+git remote add origin https://github.com/durayveon/jet-lag-recovery-credit-repair.git
+git branch -M main
+git push -u origin main
+
+# 3. Connect GitHub to Vercel for auto-deployment:
+# - Go to your Vercel dashboard: https://vercel.com/butlers-projects-b86f490d
+# - Click on 'jet-lag-credit-repair' project
+# - Go to Settings > Git
+# - Connect to GitHub repository
+# - Enable auto-deployment on push
+
+✅ RESULT: Every git push will auto-deploy to https://jet-lag-credit-repair.vercel.app
+

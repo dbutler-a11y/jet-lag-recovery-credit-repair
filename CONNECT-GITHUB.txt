@@ -1,0 +1,19 @@
+# Commands to run after creating GitHub repository:
+
+# Replace YOUR_USERNAME with 'durayveon' or your actual username
+git remote add origin https://github.com/durayveon/jet-lag-recovery-credit-repair.git
+git branch -M main
+git push -u origin main
+
+# After successful push:
+# 1. Go to https://vercel.com/new
+# 2. Click 'Import Git Repository'  
+# 3. Select: durayveon/jet-lag-recovery-credit-repair
+# 4. Click 'Deploy'
+
+# ✅ RESULT: 
+# - Live website with custom domain
+# - Auto-deployment on every git push
+# - Real credit reports and CEO images live
+# - Revenue tracking active for 10% commission
+

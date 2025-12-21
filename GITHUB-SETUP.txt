@@ -1,0 +1,26 @@
+📋 GITHUB REPOSITORY SETUP STEPS:
+
+🔗 Method A: GitHub CLI (if available)
+gh repo create jet-lag-recovery-credit-repair --public
+
+🔗 Method B: GitHub Web Interface  
+1. Go to: https://github.com/new
+2. Repository name: jet-lag-recovery-credit-repair
+3. Description: Professional credit repair website with real client results
+4. Set to Public
+5. Click 'Create repository'
+6. Copy the repository URL
+
+📤 PUSH TO GITHUB:
+git remote add origin [YOUR_REPO_URL]
+git branch -M main  
+git push -u origin main
+
+🔗 CONNECT TO VERCEL:
+1. Go to: https://vercel.com/new
+2. Click 'Import Git Repository'
+3. Select your GitHub repo
+4. Deploy automatically!
+
+✅ RESULT: Auto-deployment on every git push!
+
