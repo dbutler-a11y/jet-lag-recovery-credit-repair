@@ -1,0 +1,19 @@
+{
+  "name": "jet-lag-recovery-credit-repair",
+  "version": "1.0.0",
+  "description": "Professional credit repair website with real client results and strategic social proof",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8080",
+    "build": "echo \"Static site - no build needed\"",
+    "start": "python3 -m http.server 8080"
+  },
+  "keywords": [
+    "credit-repair",
+    "jet-lag-recovery", 
+    "financial-services",
+    "credit-score-improvement"
+  ],
+  "author": "Jet Lag Recovery",
+  "license": "MIT"
+}

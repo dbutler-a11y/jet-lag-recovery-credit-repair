@@ -1,0 +1,30 @@
+=== JET LAG RECOVERY CREDIT REPAIR - DEPLOYMENT INSTRUCTIONS ===
+
+📁 PROJECT LOCATION: /Users/mac/jet-lag-credit-repair/
+
+🚀 QUICK VERCEL DEPLOYMENT:
+cd /Users/mac/jet-lag-credit-repair
+vercel --prod
+
+📋 FILES READY FOR DEPLOYMENT:
+✅ index.html - Complete website
+✅ 6 Professional CEO images  
+✅ 3 Real credit report screenshots
+✅ Hero background image
+✅ Brand design tokens
+✅ Vercel configuration
+
+🌐 ALTERNATIVE DEPLOYMENT METHODS:
+1. Drag folder to netlify.com (instant deployment)
+2. Upload to GitHub + connect Vercel
+3. Use Vercel web interface
+
+💎 FEATURES INCLUDED:
+- Real 153+ point credit score improvements
+- Professional success imagery
+- Revenue tracking (10% commission)
+- Fully responsive design
+- Strategic social proof placement
+
+⚡ The site is 100% production-ready and optimized for conversions!
+
