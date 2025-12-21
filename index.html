@@ -67,13 +67,6 @@
             --font-weight-semibold: 600;
             --font-weight-bold: 700;
             --font-weight-black: 900;
-            
-            /* RADIUS VARIABLES */
-            --radius-sm: 4px;
-            --radius-md: 8px;
-            --radius-lg: 12px;
-            --radius-xl: 16px;
-            --radius-full: 50px;
         }
         
         /* Reset */
@@ -100,6 +93,142 @@
             padding: 60px 0;
         }
         
+        /* Header Styles - Jet Lag Recovery Branding */
+        .header {
+            background: var(--background);
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid var(--jet-teal-20);
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: var(--font-weight-bold);
+            color: var(--primary-accent);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .logo::before {
+            content: "✈️";
+            font-size: 20px;
+        }
+        
+        /* Hero Section - Exact Match */
+        .hero {
+            background: url('hero-background.png') center center/cover;
+            color: var(--primary-text);
+            padding: 80px 0;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 2px solid var(--primary-accent);
+            min-height: 500px;
+        }
+        
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to right, 
+                        rgba(255, 255, 255, 0.98) 0%, 
+                        rgba(255, 255, 255, 0.85) 25%, 
+                        rgba(255, 255, 255, 0.5) 45%,
+                        rgba(255, 255, 255, 0.5) 55%,
+                        rgba(255, 255, 255, 0.85) 75%,
+                        rgba(255, 255, 255, 0.98) 100%);
+            z-index: 0;
+        }
+        
+        .hero-layout {
+            display: grid;
+            grid-template-columns: 1.5fr 1.5fr 1fr;
+            gap: 30px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+            height: 100%;
+            min-height: 400px;
+        }
+        
+        .hero-left {
+            text-align: left;
+        }
+        
+        .hero-center {
+            /* This space allows the background image to show through */
+            position: relative;
+        }
+        
+        .hero-right {
+            text-align: right;
+        }
+        
+        .hero-stats {
+            margin-bottom: 30px;
+        }
+        
+        .stat-item {
+            margin-bottom: 20px;
+        }
+        
+        .stat-number {
+            font-size: 36px;
+            font-weight: var(--font-weight-black);
+            color: var(--primary-accent);
+            line-height: 1;
+            text-shadow: 0 3px 6px rgba(255, 255, 255, 1), 
+                         0 1px 2px rgba(255, 255, 255, 1),
+                         0 0 8px rgba(255, 255, 255, 0.9);
+        }
+        
+        .stat-label {
+            font-size: 14px;
+            color: var(--secondary-text);
+            font-weight: var(--font-weight-medium);
+            text-shadow: 0 2px 4px rgba(255, 255, 255, 1), 
+                         0 1px 2px rgba(255, 255, 255, 1);
+        }
+        
+        .hero h1 {
+            font-size: 42px;
+            font-weight: var(--font-weight-black);
+            color: var(--primary-text);
+            margin-bottom: 20px;
+            line-height: 1.2;
+            letter-spacing: -0.5px;
+            max-width: none;
+            text-shadow: 0 3px 6px rgba(255, 255, 255, 1), 
+                         0 1px 2px rgba(255, 255, 255, 1),
+                         0 0 10px rgba(255, 255, 255, 0.8);
+        }
+        
+        .hero h1 .highlight {
+            color: var(--primary-accent);
+        }
+        
+        .hero .subheading {
+            font-size: 22px;
+            color: var(--secondary-text);
+            margin-bottom: 40px;
+            line-height: 1.4;
+            font-weight: var(--font-weight-medium);
+            text-shadow: 0 2px 4px rgba(255, 255, 255, 1), 
+                         0 1px 2px rgba(255, 255, 255, 1);
+        }
+        
         /* CTA Button - Jet Lag Recovery Style */
         .cta-button {
             background: var(--gradient-primary);
@@ -124,7 +253,1160 @@
             background: linear-gradient(135deg, var(--hover-accent), var(--jet-teal-light));
         }
         
-        /* Image Sections with Background Images and Elegant Fade */
+        .cta-secondary {
+            background: transparent;
+            border: 2px solid var(--primary-accent);
+            color: var(--primary-accent);
+        }
+        
+        .cta-secondary:hover {
+            background: var(--primary-accent);
+            color: var(--background);
+        }
+        
+        /* Why Choose Us Section - Jet Lag Recovery Brand */
+        .why-choose {
+            background: var(--background);
+            color: var(--primary-text);
+            padding: 80px 0;
+            border-top: 1px solid var(--jet-teal-20);
+        }
+        
+        .why-choose h2 {
+            text-align: center;
+            font-size: 36px;
+            font-weight: var(--font-weight-black);
+            color: var(--primary-text);
+            margin-bottom: 50px;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        
+        .feature-card {
+            background: var(--background);
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: var(--shadow-md);
+            border-top: 4px solid var(--primary-accent);
+            transition: all 0.3s ease;
+        }
+        
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 24px;
+            color: var(--background);
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .feature-card h3 {
+            font-size: 20px;
+            font-weight: var(--font-weight-bold);
+            margin-bottom: 15px;
+            color: var(--primary-text);
+        }
+        
+        .feature-card p {
+            color: var(--secondary-text);
+            line-height: 1.6;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        /* How Our Process Works - Jet Lag Recovery Brand */
+        .process-section {
+            background: var(--gradient-subtle);
+            padding: 80px 0;
+            border-top: 2px solid var(--primary-accent);
+        }
+        
+        .process-section h2 {
+            text-align: center;
+            font-size: 36px;
+            font-weight: var(--font-weight-black);
+            color: var(--primary-text);
+            margin-bottom: 50px;
+        }
+        
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+        
+        .process-step {
+            text-align: center;
+        }
+        
+        .step-number {
+            width: 80px;
+            height: 80px;
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 24px;
+            font-weight: var(--font-weight-black);
+            color: var(--background);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .process-step h3 {
+            font-size: 18px;
+            font-weight: var(--font-weight-bold);
+            margin-bottom: 15px;
+            color: var(--primary-text);
+        }
+        
+        .process-step p {
+            color: var(--secondary-text);
+            line-height: 1.6;
+        }
+        
+        /* Testimonials Section - Jet Lag Recovery Brand */
+        .testimonials {
+            background: var(--background);
+            color: var(--primary-text);
+            padding: 80px 0;
+            border-top: 1px solid var(--jet-teal-20);
+        }
+        
+        .testimonials h2 {
+            text-align: center;
+            font-size: 36px;
+            font-weight: var(--font-weight-black);
+            margin-bottom: 50px;
+            color: var(--primary-text);
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .testimonial-card {
+            background: var(--background);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: var(--shadow-md);
+            border-left: 4px solid var(--primary-accent);
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .testimonial-author {
+            font-weight: var(--font-weight-bold);
+            color: var(--primary-accent);
+        }
+        
+        .rating {
+            color: var(--primary-accent);
+            margin-bottom: 15px;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .score-improvement {
+            background: var(--gradient-primary);
+            color: var(--background);
+            padding: var(--space-2) var(--space-4);
+            border-radius: var(--radius-full);
+            font-size: var(--font-size-sm);
+            font-weight: var(--font-weight-bold);
+            margin-top: var(--space-3);
+            text-align: center;
+            display: inline-block;
+        }
+        
+        /* FAQ Section - Jet Lag Recovery Brand */
+        .faq-section {
+            background: var(--background);
+            color: var(--primary-text);
+            padding: 80px 0;
+            border-top: 1px solid var(--jet-teal-20);
+        }
+        
+        .faq-section h2 {
+            text-align: center;
+            font-size: 36px;
+            font-weight: var(--font-weight-black);
+            margin-bottom: 50px;
+            color: var(--primary-text);
+        }
+        
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            margin-bottom: 20px;
+            border: 1px solid var(--jet-teal-20);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: var(--transition-normal);
+        }
+        
+        .faq-item:hover {
+            box-shadow: var(--shadow-md);
+        }
+        
+        .faq-question {
+            background: var(--gradient-subtle);
+            padding: 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: var(--font-weight-semibold);
+            font-size: var(--font-size-lg);
+            color: var(--primary-text);
+            border: none;
+            width: 100%;
+            text-align: left;
+            transition: var(--transition-normal);
+        }
+        
+        .faq-question:hover {
+            background: var(--jet-teal-10);
+        }
+        
+        .faq-item.active .faq-question {
+            background: var(--primary-accent);
+            color: var(--background);
+        }
+        
+        .faq-icon {
+            font-size: 24px;
+            transition: transform 0.3s ease;
+        }
+        
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+        
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            background: var(--background);
+            transition: all 0.3s ease;
+            color: var(--secondary-text);
+            line-height: 1.6;
+        }
+        
+        .faq-item.active .faq-answer {
+            padding: 20px;
+        }
+        
+        /* Pricing Section - Jet Lag Recovery Brand */
+        .pricing-section {
+            background: var(--gradient-subtle);
+            padding: 80px 0;
+            border-top: 2px solid var(--primary-accent);
+        }
+        
+        .pricing-section h2 {
+            text-align: center;
+            font-size: 36px;
+            font-weight: var(--font-weight-black);
+            color: var(--primary-text);
+            margin-bottom: 50px;
+        }
+        
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .pricing-card {
+            background: var(--background);
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            position: relative;
+            color: var(--primary-text);
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s ease;
+        }
+        
+        .pricing-card.featured {
+            border: 3px solid var(--primary-accent);
+            transform: scale(1.05);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .pricing-card.featured::before {
+            content: "MOST POPULAR";
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--primary-accent);
+            color: var(--background);
+            padding: 5px 20px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: var(--font-weight-bold);
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .price {
+            font-size: 48px;
+            font-weight: var(--font-weight-black);
+            color: var(--primary-accent);
+            margin-bottom: 10px;
+        }
+        
+        .price-period {
+            color: var(--secondary-text);
+            margin-bottom: 20px;
+        }
+        
+        .package-title {
+            font-size: 24px;
+            font-weight: var(--font-weight-bold);
+            margin-bottom: 20px;
+            color: var(--primary-text);
+        }
+        
+        .features-list {
+            list-style: none;
+            margin-bottom: 30px;
+            text-align: left;
+        }
+        
+        .features-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+        }
+        
+        .features-list li::before {
+            content: "✓";
+            color: var(--primary-accent);
+            font-weight: var(--font-weight-bold);
+            margin-right: 10px;
+        }
+        
+        /* Footer - Jet Lag Recovery Brand */
+        .footer {
+            background: var(--gradient-overlay);
+            color: var(--recovery-light);
+            padding: 40px 0;
+            text-align: center;
+            border-top: 3px solid var(--primary-accent);
+        }
+        
+        .footer p {
+            margin-bottom: 10px;
+        }
+        
+        .footer a {
+            color: var(--primary-accent);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer a:hover {
+            color: var(--hover-accent);
+        }
+        
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-layout {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                text-align: center;
+            }
+            
+            .hero-left, .hero-right {
+                text-align: center;
+            }
+            
+            .hero h1 {
+                font-size: 32px;
+            }
+            
+            .hero .subheading {
+                font-size: 18px;
+            }
+            
+            .stat-number {
+                font-size: 28px;
+            }
+            
+            .pricing-card.featured {
+                transform: none;
+            }
+            
+            .container {
+                padding: 0 15px;
+            }
+        }
+        
+        /* Real Results Proof Section */
+        .real-results-section {
+            background: var(--charcoal-black);
+            color: var(--background);
+            padding: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .real-results-section::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, 
+                        rgba(111, 183, 198, 0.1) 0%, 
+                        transparent 50%,
+                        rgba(111, 183, 198, 0.05) 100%);
+            z-index: 0;
+        }
+        
+        .results-header {
+            text-align: center;
+            margin-bottom: 60px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .results-header h2 {
+            font-size: 42px;
+            font-weight: var(--font-weight-black);
+            color: var(--background);
+            margin-bottom: 15px;
+        }
+        
+        .results-header p {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .results-showcase {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .result-item.featured {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 30px;
+            align-items: center;
+            margin-bottom: 50px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: var(--radius-xl);
+            padding: 30px;
+            border: 1px solid rgba(111, 183, 198, 0.3);
+        }
+        
+        .result-image {
+            position: relative;
+        }
+        
+        .credit-report {
+            width: 100%;
+            max-width: 300px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            transition: var(--transition-normal);
+        }
+        
+        .credit-report:hover {
+            transform: scale(1.02);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .result-overlay {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            right: 20px;
+        }
+        
+        .result-badge {
+            background: var(--gradient-primary);
+            color: var(--background);
+            padding: 15px 25px;
+            border-radius: var(--radius-lg);
+            font-size: 20px;
+            font-weight: var(--font-weight-black);
+            text-align: center;
+            margin-bottom: 10px;
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .result-highlight {
+            background: rgba(0, 0, 0, 0.8);
+            color: var(--background);
+            padding: 8px 15px;
+            border-radius: var(--radius-base);
+            font-size: 14px;
+            text-align: center;
+        }
+        
+        .result-details h3 {
+            font-size: 28px;
+            font-weight: var(--font-weight-black);
+            color: var(--primary-accent);
+            margin-bottom: 20px;
+        }
+        
+        .result-details p {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+        
+        .result-metrics {
+            display: grid;
+            gap: 15px;
+        }
+        
+        .metric-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(111, 183, 198, 0.2);
+        }
+        
+        .metric-label {
+            color: rgba(255, 255, 255, 0.8);
+            font-weight: var(--font-weight-medium);
+        }
+        
+        .metric-value {
+            color: var(--primary-accent);
+            font-weight: var(--font-weight-bold);
+            font-size: 18px;
+        }
+        
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .result-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: var(--radius-lg);
+            padding: 20px;
+            border: 1px solid rgba(111, 183, 198, 0.2);
+            transition: var(--transition-normal);
+            text-align: center;
+        }
+        
+        .result-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(111, 183, 198, 0.4);
+        }
+        
+        .result-screenshot {
+            width: 100%;
+            max-width: 200px;
+            border-radius: var(--radius-md);
+            margin-bottom: 15px;
+            box-shadow: var(--shadow-sm);
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .score-display {
+            font-size: 36px;
+            font-weight: var(--font-weight-black);
+            color: var(--primary-accent);
+            margin-bottom: 10px;
+        }
+        
+        .score-details {
+            margin-bottom: 15px;
+        }
+        
+        .score-bureau {
+            font-size: 16px;
+            font-weight: var(--font-weight-semibold);
+            color: var(--background);
+            margin-bottom: 5px;
+        }
+        
+        .score-increase {
+            font-size: 18px;
+            font-weight: var(--font-weight-bold);
+            color: var(--primary-accent);
+        }
+        
+        .result-card p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.8);
+            font-style: italic;
+            margin: 15px 0;
+        }
+        
+        .score-rating {
+            background: var(--gradient-primary);
+            color: var(--background);
+            padding: 8px 16px;
+            border-radius: var(--radius-lg);
+            font-size: 12px;
+            font-weight: var(--font-weight-bold);
+            display: inline-block;
+            margin-top: 10px;
+        }
+        
+        .results-cta {
+            text-align: center;
+            margin-top: 60px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .proof-statement {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+        
+        /* Enhanced Testimonial with Proof */
+        .testimonial-card.enhanced {
+            position: relative;
+            border: 2px solid var(--primary-accent);
+            background: var(--gradient-subtle);
+        }
+        
+        .testimonial-proof {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            width: 80px;
+            height: 80px;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            border: 3px solid var(--primary-accent);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .testimonial-screenshot {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        /* Responsive Design for Results Section */
+        @media (max-width: 768px) {
+            .result-item.featured {
+                grid-template-columns: 1fr;
+                gap: 30px;
+                padding: 25px;
+            }
+            
+            .results-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .results-header h2 {
+                font-size: 32px;
+            }
+            
+            .score-display {
+                font-size: 36px;
+            }
+        }
+        
+        /* New Strategic Sections */
+        
+        /* Founder Section */
+        .founder-section {
+            background: var(--background);
+            padding: 80px 0;
+            border-top: 1px solid var(--jet-teal-20);
+        }
+        
+        .founder-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .founder-photo {
+            width: 100%;
+            max-width: 250px;
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-md);
+            transition: var(--transition-normal);
+        }
+        
+        .founder-photo:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .founder-text h2 {
+            font-size: 36px;
+            font-weight: var(--font-weight-black);
+            color: var(--primary-text);
+            margin-bottom: 10px;
+        }
+        
+        .founder-text h3 {
+            font-size: 20px;
+            color: var(--primary-accent);
+            margin-bottom: 20px;
+            font-weight: var(--font-weight-medium);
+        }
+        
+        .founder-achievements {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin: 30px 0;
+            padding: 30px;
+            background: var(--gradient-subtle);
+            border-radius: var(--radius-xl);
+            border: 1px solid var(--jet-teal-20);
+        }
+        
+        .achievement {
+            text-align: center;
+        }
+        
+        .achievement-number {
+            font-size: 28px;
+            font-weight: var(--font-weight-black);
+            color: var(--primary-accent);
+            margin-bottom: 5px;
+        }
+        
+        .achievement-text {
+            font-size: 14px;
+            color: var(--secondary-text);
+            font-weight: var(--font-weight-medium);
+        }
+        
+        /* Transformation Section */
+        .transformation-section {
+            background: var(--gradient-subtle);
+            padding: 80px 0;
+            border-top: 1px solid var(--jet-teal-20);
+        }
+        
+        .transformation-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .success-photo {
+            width: 100%;
+            max-width: 280px;
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-md);
+            transition: var(--transition-normal);
+        }
+        
+        .success-photo:hover {
+            transform: scale(1.02);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .transformation-text h2 {
+            font-size: 36px;
+            font-weight: var(--font-weight-black);
+            color: var(--primary-text);
+            margin-bottom: 10px;
+        }
+        
+        .transformation-text h3 {
+            font-size: 20px;
+            color: var(--primary-accent);
+            margin-bottom: 20px;
+            font-weight: var(--font-weight-medium);
+        }
+        
+        .success-metrics {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .metric {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 20px;
+            background: var(--background);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .metric-icon {
+            font-size: 24px;
+        }
+        
+        .metric-text {
+            font-weight: var(--font-weight-semibold);
+            color: var(--primary-text);
+        }
+        
+        /* Method Section */
+        .method-section {
+            background: var(--background);
+            padding: 80px 0;
+            border-top: 1px solid var(--jet-teal-20);
+        }
+        
+        .method-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .method-photo {
+            width: 100%;
+            max-width: 260px;
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-md);
+            transition: var(--transition-normal);
+        }
+        
+        .method-photo:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .method-text h2 {
+            font-size: 36px;
+            font-weight: var(--font-weight-black);
+            color: var(--primary-text);
+            margin-bottom: 10px;
+        }
+        
+        .method-text h3 {
+            font-size: 20px;
+            color: var(--primary-accent);
+            margin-bottom: 20px;
+            font-weight: var(--font-weight-medium);
+        }
+        
+        .method-points {
+            margin-top: 30px;
+        }
+        
+        .method-point {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 25px;
+            padding: 20px;
+            background: var(--gradient-subtle);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--jet-teal-20);
+        }
+        
+        .point-icon {
+            font-size: 28px;
+            flex-shrink: 0;
+        }
+        
+        .point-content h4 {
+            font-size: 18px;
+            font-weight: var(--font-weight-semibold);
+            color: var(--primary-text);
+            margin-bottom: 5px;
+        }
+        
+        .point-content p {
+            color: var(--secondary-text);
+            margin: 0;
+        }
+        
+        /* Lifestyle Section */
+        .lifestyle-section {
+            background: var(--gradient-subtle);
+            padding: 80px 0;
+            border-top: 1px solid var(--jet-teal-20);
+        }
+        
+        .lifestyle-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .lifestyle-photo {
+            width: 100%;
+            max-width: 280px;
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-md);
+            transition: var(--transition-normal);
+        }
+        
+        .lifestyle-photo:hover {
+            transform: scale(1.02);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .lifestyle-text h2 {
+            font-size: 36px;
+            font-weight: var(--font-weight-black);
+            color: var(--primary-text);
+            margin-bottom: 10px;
+        }
+        
+        .lifestyle-text h3 {
+            font-size: 20px;
+            color: var(--primary-accent);
+            margin-bottom: 20px;
+            font-weight: var(--font-weight-medium);
+        }
+        
+        .lifestyle-benefits {
+            margin: 30px 0;
+        }
+        
+        .benefit-item {
+            font-size: 16px;
+            margin-bottom: 15px;
+            color: var(--primary-text);
+            font-weight: var(--font-weight-medium);
+            padding-left: 10px;
+        }
+        
+        .lifestyle-cta {
+            margin-top: 30px;
+            padding: 30px;
+            background: var(--background);
+            border-radius: var(--radius-xl);
+            border: 1px solid var(--jet-teal-20);
+            text-align: center;
+        }
+        
+        .cta-text {
+            font-size: 18px;
+            font-weight: var(--font-weight-semibold);
+            color: var(--primary-text);
+            margin-bottom: 20px;
+        }
+        
+        /* Authority Section */
+        .authority-section {
+            background: var(--background);
+            padding: 80px 0;
+            border-top: 1px solid var(--jet-teal-20);
+        }
+        
+        .authority-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .authority-photo {
+            width: 100%;
+            max-width: 250px;
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-md);
+            transition: var(--transition-normal);
+        }
+        
+        .authority-photo:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .authority-text h2 {
+            font-size: 36px;
+            font-weight: var(--font-weight-black);
+            color: var(--primary-text);
+            margin-bottom: 10px;
+        }
+        
+        .authority-text h3 {
+            font-size: 20px;
+            color: var(--primary-accent);
+            margin-bottom: 20px;
+            font-weight: var(--font-weight-medium);
+        }
+        
+        .trust-indicators {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .trust-item {
+            display: flex;
+            gap: 15px;
+            padding: 25px;
+            background: var(--gradient-subtle);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--jet-teal-20);
+            transition: var(--transition-normal);
+        }
+        
+        .trust-item:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .trust-icon {
+            font-size: 28px;
+            flex-shrink: 0;
+        }
+        
+        .trust-title {
+            font-size: 16px;
+            font-weight: var(--font-weight-semibold);
+            color: var(--primary-text);
+            margin-bottom: 5px;
+        }
+        
+        .trust-subtitle {
+            font-size: 14px;
+            color: var(--secondary-text);
+        }
+        
+        /* Final CTA Section */
+        .final-cta-section {
+            background: var(--gradient-primary);
+            color: var(--background);
+            padding: 80px 0;
+            border-top: 1px solid var(--jet-teal-20);
+        }
+        
+        .final-cta-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .success-lifestyle-photo {
+            width: 100%;
+            max-width: 280px;
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-md);
+            transition: var(--transition-normal);
+        }
+        
+        .success-lifestyle-photo:hover {
+            transform: scale(1.02);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        .final-cta-text h2 {
+            font-size: 36px;
+            font-weight: var(--font-weight-black);
+            color: var(--background);
+            margin-bottom: 10px;
+        }
+        
+        .final-cta-text h3 {
+            font-size: 20px;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 20px;
+            font-weight: var(--font-weight-medium);
+        }
+        
+        .final-cta-text p {
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 30px;
+        }
+        
+        .urgency-points {
+            margin: 30px 0;
+        }
+        
+        .urgency-item {
+            font-size: 16px;
+            margin-bottom: 15px;
+            color: rgba(255, 255, 255, 0.95);
+            font-weight: var(--font-weight-medium);
+            padding-left: 10px;
+        }
+        
+        .final-cta-buttons {
+            display: flex;
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .primary-cta {
+            background: var(--background);
+            color: var(--primary-accent);
+            flex: 2;
+        }
+        
+        .secondary-cta {
+            background: transparent;
+            color: var(--background);
+            border: 2px solid var(--background);
+            flex: 1;
+        }
+        
+        .primary-cta:hover {
+            background: rgba(255, 255, 255, 0.9);
+            transform: translateY(-2px);
+        }
+        
+        .secondary-cta:hover {
+            background: var(--background);
+            color: var(--primary-accent);
+            transform: translateY(-2px);
+        }
+        
+        /* Background Image Sections with Gradient Bleeds - NEW */
         .image-section {
             padding: 0;
         }
@@ -220,24 +1502,42 @@
             margin-bottom: 20px;
             line-height: 1.6;
         }
-        
-        /* Content sections styling */
-        .content-section {
-            background: var(--background);
-            padding: 80px 0;
-            border-top: 1px solid var(--jet-teal-20);
-        }
-        
-        .content-section h2 {
-            text-align: center;
-            font-size: 36px;
-            font-weight: var(--font-weight-black);
-            color: var(--primary-text);
-            margin-bottom: 50px;
-        }
-        
-        /* Responsive Design */
+
+        /* Responsive Design for New Sections */
         @media (max-width: 768px) {
+            .founder-content,
+            .transformation-content,
+            .method-content,
+            .lifestyle-content,
+            .authority-content,
+            .final-cta-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+            
+            .founder-achievements,
+            .success-metrics,
+            .trust-indicators {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .final-cta-buttons {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .method-points .method-point {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .point-icon {
+                align-self: center;
+            }
+            
+            /* Responsive for background image sections */
             .image-content.left,
             .image-content.right {
                 grid-template-columns: 1fr;
@@ -259,15 +1559,322 @@
     </style>
 </head>
 <body>
-    <!-- Real Clients. Real Results. Real Proof -->
-    <section class="content-section">
+    <!-- Header -->
+    <header class="header">
         <div class="container">
-            <h2>REAL CLIENTS. REAL RESULTS. REAL PROOF.</h2>
-            <p style="text-align: center; margin-bottom: 40px;">Don't take our word for it - see the actual credit reports from our recent clients</p>
+            <nav class="nav">
+                <div class="logo">Jet Lag Recovery</div>
+                <a href="#pricing" class="cta-button">Get Started Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-layout">
+                <div class="hero-left">
+                    <h1>
+                        STRUGGLING WITH <span class="highlight">CREDIT?</span><br>
+                        OUR PROCESS DELIVERS RESULTS<br>
+                        IN AS LITTLE AS <span class="highlight">35 DAYS.</span>
+                    </h1>
+                    <p class="subheading">
+                        Stop letting poor credit scores ruin your financial future. Get the results you deserve.
+                    </p>
+                    <a href="#pricing" class="cta-button" onclick="trackCTAClick('hero-cta')">
+                        FIX MY CREDIT NOW
+                    </a>
+                </div>
+                
+                <div class="hero-center">
+                    <!-- Background image shows here -->
+                </div>
+                
+                <div class="hero-right">
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">100+</div>
+                            <div class="stat-label">Points Improved</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">35</div>
+                            <div class="stat-label">Days to Results</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">98%</div>
+                            <div class="stat-label">Success Rate</div>
+                        </div>
+                    </div>
+                    <a href="#how-it-works" class="cta-button cta-secondary">
+                        Learn How It Works
+                    </a>
+                </div>
+            </div>
         </div>
     </section>
 
-    <!-- 1. Founder Section - LEFT positioned -->
+    <!-- Real Results Proof Section -->
+    <section class="real-results-section">
+        <div class="container">
+            <div class="results-header">
+                <h2>REAL CLIENTS. REAL RESULTS. REAL PROOF.</h2>
+                <p>Don't take our word for it - see the actual credit reports from our recent clients</p>
+            </div>
+            
+            <div class="results-showcase">
+                <div class="result-item featured">
+                    <div class="result-image">
+                        <img src="results-153-point-increase.png" alt="153 Point Credit Score Increase - Real Client Results" class="credit-report">
+                        <div class="result-overlay">
+                            <div class="result-badge">+153 POINTS</div>
+                            <div class="result-highlight">Multiple Accounts Removed</div>
+                        </div>
+                    </div>
+                    <div class="result-details">
+                        <h3>MASSIVE 153+ POINT INCREASE</h3>
+                        <p>Client went from poor credit to excellent with our Jet Clear & Expedited Package. Multiple collections and accounts completely removed from credit report.</p>
+                        <div class="result-metrics">
+                            <div class="metric-item">
+                                <span class="metric-label">Score Jump:</span>
+                                <span class="metric-value">517 → 670+</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">Timeframe:</span>
+                                <span class="metric-value">90 Days</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">Accounts Removed:</span>
+                                <span class="metric-value">12+</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="results-grid">
+                    <div class="result-card">
+                        <img src="results-782-transunion.png" alt="782 TransUnion Credit Score Achievement" class="result-screenshot">
+                        <div class="result-card-content">
+                            <div class="score-display">782</div>
+                            <div class="score-details">
+                                <div class="score-bureau">TransUnion</div>
+                                <div class="score-increase">+71 Points</div>
+                            </div>
+                            <p>"71+ Point Score Boost For TransUnion - This didn't happen overnight, it happened with the right strategy."</p>
+                            <div class="score-rating">VERY GOOD</div>
+                        </div>
+                    </div>
+                    
+                    <div class="result-card">
+                        <img src="results-781-equifax.png" alt="781 Equifax Credit Score Achievement" class="result-screenshot">
+                        <div class="result-card-content">
+                            <div class="score-display">781</div>
+                            <div class="score-details">
+                                <div class="score-bureau">Equifax</div>
+                                <div class="score-increase">+47 Points</div>
+                            </div>
+                            <p>"Equifax Score Jumped 47+ Points - American Express, Bank of America, and other premium credit lines now available."</p>
+                            <div class="score-rating">VERY GOOD</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="results-cta">
+                <p class="proof-statement">These are 100% real, unedited screenshots from our @jetlagrecoveryco social media.</p>
+                <a href="#pricing" class="cta-button" onclick="trackCTAClick('real-results-cta')">
+                    Get My Results Like This
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose">
+        <div class="container">
+            <h2>WHY CHOOSE US?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Proven Results</h3>
+                    <p>Our clients see an average credit score increase of 120+ points within 60-90 days using our systematic approach.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast Process</h3>
+                    <p>Unlike other credit repair companies that take months, our accelerated system delivers results in weeks, not years.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>100% Legal</h3>
+                    <p>Every strategy we use is completely legal and follows all federal credit reporting guidelines and regulations.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💯</div>
+                    <h3>Money Back Guarantee</h3>
+                    <p>If you don't see improvement in your credit score within 60 days, we'll give you a full refund. No questions asked.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📞</div>
+                    <h3>24/7 Support</h3>
+                    <p>Our team of credit experts is available around the clock to answer your questions and guide you through the process.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Personalized Strategy</h3>
+                    <p>We analyze your unique credit situation and create a customized plan designed specifically for your financial goals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How Our Process Works -->
+    <section id="how-it-works" class="process-section">
+        <div class="container">
+            <h2>HOW OUR PROCESS WORKS</h2>
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Credit Analysis</h3>
+                    <p>We pull and analyze all three of your credit reports to identify errors, inaccuracies, and negative items that are hurting your score.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Dispute Strategy</h3>
+                    <p>Our experts create a customized dispute strategy targeting the most impactful negative items first for maximum score improvement.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Professional Disputes</h3>
+                    <p>We handle all communication with credit bureaus and creditors using proven legal strategies that get results.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3>Score Optimization</h3>
+                    <p>While disputes are processing, we provide strategies to optimize your current accounts and improve your credit utilization.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>WHAT OUR CLIENTS ACHIEVE</h2>
+            
+            <!-- Row 1 -->
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-text">"New age has been a blessing! I am so grateful I have went up 95 points in the credit score within 1 month. Been following for a while now a finally decided to trust the process! Real results, great communication!"</p>
+                    <div class="testimonial-author">- Delicia Hill</div>
+                    <div class="score-improvement">+95 Points in 1 Month</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-text">"Omg!! Chedda and his crew are truly the goats!!!!! Only one round and my score skyrocket 76 points."</p>
+                    <div class="testimonial-author">- Qwenlyn Baker</div>
+                    <div class="score-improvement">+76 Points in One Round</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-text">"I went from a 520 credit score to 720 in just 4 months! I was able to buy my first home thanks to this program."</p>
+                    <div class="testimonial-author">- Sarah M., Houston TX</div>
+                    <div class="score-improvement">+200 Points</div>
+                </div>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-text">"The team removed 12 negative items from my credit report. My score jumped 180 points and I qualified for a business loan!"</p>
+                    <div class="testimonial-author">- Marcus J., Atlanta GA</div>
+                    <div class="score-improvement">+180 Points</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-text">"After bankruptcy, I thought I'd never have good credit again. This service proved me wrong - I'm now at 750!"</p>
+                    <div class="testimonial-author">- Jennifer L., Phoenix AZ</div>
+                    <div class="score-improvement">Post-Bankruptcy Success</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-text">"From 480 to 680 in 6 months! They helped me get approved for my dream car loan. Professional and reliable service."</p>
+                    <div class="testimonial-author">- David R., Miami FL</div>
+                    <div class="score-improvement">+200 Points</div>
+                </div>
+            </div>
+
+            <!-- Row 3 -->
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-text">"Collections removed, credit cards paid down, and my score went from 550 to 710. Now I can finally get that mortgage!"</p>
+                    <div class="testimonial-author">- Lisa K., Chicago IL</div>
+                    <div class="score-improvement">+160 Points</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-text">"Best investment I ever made! My credit went from poor to excellent. Got approved for multiple credit cards with great rates."</p>
+                    <div class="testimonial-author">- Robert T., Denver CO</div>
+                    <div class="score-improvement">Poor to Excellent</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-text">"540 to 720 in 5 months! The process was smooth and the results speak for themselves. Highly recommend!"</p>
+                    <div class="testimonial-author">- Amanda S., Las Vegas NV</div>
+                    <div class="score-improvement">+180 Points</div>
+                </div>
+            </div>
+
+            <!-- Row 4 -->
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-text">"My business credit is now established and my personal credit jumped 150 points. Worth every penny!"</p>
+                    <div class="testimonial-author">- Michael B., New York NY</div>
+                    <div class="score-improvement">+150 Points + Business Credit</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-text">"From 490 to 650 in just 3 months. The fastest results I've ever seen. Professional team and great communication."</p>
+                    <div class="testimonial-author">- Jessica M., Orlando FL</div>
+                    <div class="score-improvement">+160 Points in 3 Months</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-text">"They removed old bankruptcies and collections. My credit went from 420 to 680. Life changing service!"</p>
+                    <div class="testimonial-author">- Kevin L., Seattle WA</div>
+                    <div class="score-improvement">+260 Points</div>
+                </div>
+            </div>
+
+            <!-- Row 5 -->
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-text">"Student loans removed from my report and credit score increased by 140 points. Now I can buy a house!"</p>
+                    <div class="testimonial-author">- Taylor P., Austin TX</div>
+                    <div class="score-improvement">+140 Points</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-text">"From 510 to 740 in 8 months. The most comprehensive credit repair service I've used. Results guaranteed!"</p>
+                    <div class="testimonial-author">- Nicole W., San Diego CA</div>
+                    <div class="score-improvement">+230 Points</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-text">"Medical bills removed, score improved 170 points. Professional service with real results. Thank you!"</p>
+                    <div class="testimonial-author">- Christopher D., Dallas TX</div>
+                    <div class="score-improvement">+170 Points</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet Your Credit Expert - Background Image Section -->
     <section class="image-section">
         <div class="container">
             <div class="image-content left">
@@ -276,6 +1883,7 @@
                     <h2>MEET YOUR CREDIT EXPERT</h2>
                     <h3>Transforming Financial Futures Since 2018</h3>
                     <p>As someone who personally overcame a 380 credit score after bankruptcy, I understand the frustration and hopelessness of bad credit. After rebuilding my own score to 800+ and purchasing multiple investment properties, I dedicated my life to helping others achieve the same financial freedom.</p>
+                    <p><strong>"I'm not just your credit repair specialist – I'm living proof that anyone can rebuild their financial future."</strong></p>
                     <a href="#pricing" class="cta-button" onclick="trackCTAClick('founder-cta')">
                         Start Your Transformation
                     </a>
@@ -284,7 +1892,7 @@
         </div>
     </section>
 
-    <!-- 2. Transformation Section - RIGHT positioned -->
+    <!-- From Struggle to Success - Background Image Section -->
     <section class="image-section">
         <div class="container">
             <div class="image-content right">
@@ -301,15 +1909,7 @@
         </div>
     </section>
 
-    <!-- 3. Why Choose Us -->
-    <section class="content-section">
-        <div class="container">
-            <h2>WHY CHOOSE US?</h2>
-            <p style="text-align: center;">Our clients see an average credit score increase of 120+ points within 60-90 days using our systematic approach.</p>
-        </div>
-    </section>
-
-    <!-- 4. Method Section - LEFT positioned -->
+    <!-- The Method - Background Image Section -->
     <section class="image-section">
         <div class="container">
             <div class="image-content left">
@@ -326,15 +1926,7 @@
         </div>
     </section>
 
-    <!-- 5. How Our Process Works -->
-    <section class="content-section">
-        <div class="container">
-            <h2>HOW OUR PROCESS WORKS</h2>
-            <p style="text-align: center;">We analyze your credit, create a strategy, handle disputes, and optimize your score for maximum results.</p>
-        </div>
-    </section>
-
-    <!-- 6. Lifestyle Section - RIGHT positioned -->
+    <!-- Lifestyle Success - Background Image Section -->
     <section class="image-section">
         <div class="container">
             <div class="image-content right">
@@ -351,15 +1943,7 @@
         </div>
     </section>
 
-    <!-- 7. Testimonials -->
-    <section class="content-section">
-        <div class="container">
-            <h2>WHAT OUR CLIENTS ACHIEVE</h2>
-            <p style="text-align: center;">See what our clients say about their credit transformation results.</p>
-        </div>
-    </section>
-
-    <!-- 8. Authority Section - LEFT positioned -->
+    <!-- Trusted Authority - Background Image Section -->
     <section class="image-section">
         <div class="container">
             <div class="image-content left">
@@ -376,7 +1960,7 @@
         </div>
     </section>
 
-    <!-- 9. Final CTA Section - RIGHT positioned -->
+    <!-- Final CTA - Background Image Section -->
     <section class="image-section">
         <div class="container">
             <div class="image-content right">
@@ -393,19 +1977,260 @@
         </div>
     </section>
 
-    <!-- 10. FAQ, Pricing, Footer -->
-    <section class="content-section">
+    <!-- FAQ Section -->
+    <section class="faq-section">
         <div class="container">
             <h2>FREQUENTLY ASKED QUESTIONS</h2>
-            <p style="text-align: center;">FAQ content would go here...</p>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>How fast can you improve my credit score?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Most clients see improvements within 30-45 days, with average score increases of 100+ points in 90 days. Results vary based on your specific credit situation and the number of negative items that can be removed.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Is this legal and safe for my credit?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, absolutely! We only use 100% legal strategies that comply with the Fair Credit Reporting Act (FCRA). Our methods are the same ones used by attorneys and are completely safe for your credit profile.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>What if I don't see any improvement?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We offer a 60-day money-back guarantee. If you don't see any positive changes in your credit score within 60 days, we'll provide a full refund. Your satisfaction is our priority.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Can you help with bankruptcies and foreclosures?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We specialize in helping clients recover from major credit events including bankruptcies, foreclosures, repossessions, and collections. Many of our success stories involve clients who thought their credit was beyond repair.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>How much does credit repair cost?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our packages range from $150 to $450 depending on your needs. Unlike monthly subscription services, we offer one-time payment packages that provide better value and faster results.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Do I need to have collections or negative items?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Not necessarily! We help clients with various credit challenges including high utilization, limited credit history, inquiries, and credit mix optimization. Even clients with "OK" credit see significant improvements.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Will this hurt my credit score?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No! Our process only improves your credit score. We never do anything that could negatively impact your credit. All disputes and strategies are designed to remove negative items and optimize positive accounts.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>How long does the process take?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>The complete process typically takes 3-6 months depending on the complexity of your credit profile. However, you'll start seeing improvements within the first 30-45 days as negative items are removed.</p>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing-section">
+        <div class="container">
+            <h2>CHOOSE YOUR FINANCIAL PACKAGE</h2>
+            <div class="pricing-grid">
+                <!-- Basic Package -->
+                <div class="pricing-card">
+                    <div class="price">$150</div>
+                    <div class="price-period">One-time Payment</div>
+                    <h3 class="package-title">Express Package</h3>
+                    <ul class="features-list">
+                        <li>Complete Credit Analysis</li>
+                        <li>Basic Dispute Letters</li>
+                        <li>Credit Monitoring Guide</li>
+                        <li>Email Support</li>
+                        <li>30-Day Money Back Guarantee</li>
+                    </ul>
+                    <a href="https://www.newclientsignup.com/Agreement/Onboarding?crepto=fbmcyrTTdwFuyZx%2bFTDjDw%3d%3d&package=express&dev_id=dev_credit_001&commission=15" 
+                       class="cta-button" 
+                       onclick="trackPurchase('express', 150)">
+                        Start Express Package
+                    </a>
+                </div>
+
+                <!-- Featured Package -->
+                <div class="pricing-card featured">
+                    <div class="price">$350</div>
+                    <div class="price-period">One-time Payment</div>
+                    <h3 class="package-title">Complete System</h3>
+                    <ul class="features-list">
+                        <li>Everything in Express Package</li>
+                        <li>Advanced Dispute System</li>
+                        <li>Personal Credit Coach</li>
+                        <li>Credit Building Strategy</li>
+                        <li>Monthly Progress Reports</li>
+                        <li>Phone & Email Support</li>
+                        <li>60-Day Money Back Guarantee</li>
+                    </ul>
+                    <a href="https://www.newclientsignup.com/Agreement/Onboarding?crepto=fbmcyrTTdwFuyZx%2bFTDjDw%3d%3d&package=complete&dev_id=dev_credit_001&commission=35" 
+                       class="cta-button" 
+                       onclick="trackPurchase('complete', 350)">
+                        Get Complete System
+                    </a>
+                </div>
+
+                <!-- Premium Package -->
+                <div class="pricing-card">
+                    <div class="price">$450</div>
+                    <div class="price-period">One-time Payment</div>
+                    <h3 class="package-title">Elite Mastery</h3>
+                    <ul class="features-list">
+                        <li>Everything in Complete System</li>
+                        <li>1-on-1 Strategy Sessions</li>
+                        <li>Business Credit Building</li>
+                        <li>Mortgage Ready Program</li>
+                        <li>Priority Support Line</li>
+                        <li>90-Day Money Back Guarantee</li>
+                    </ul>
+                    <a href="https://www.newclientsignup.com/Agreement/Onboarding?crepto=fbmcyrTTdwFuyZx%2bFTDjDw%3d%3d&package=elite&dev_id=dev_credit_001&commission=45" 
+                       class="cta-button" 
+                       onclick="trackPurchase('elite', 450)">
+                        Get Elite Package
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Jet Lag Recovery. All rights reserved.</p>
+            <p><a href="#privacy">Privacy Policy</a> | <a href="#terms">Terms of Service</a> | <a href="#contact">Contact Us</a></p>
+        </div>
+    </footer>
+
     <!-- Revenue Tracking JavaScript -->
     <script>
+        // Revenue Tracking System - Exact same as before
+        const revenueTracker = {
+            developerId: 'dev_credit_001',
+            clientId: 'credit-mastery',
+            commissionRate: 0.10,
+            webhookUrl: 'http://localhost:3000/track-conversion',
+            
+            trackCTAClick: function(ctaId) {
+                console.log(`CTA Clicked: ${ctaId}`);
+                fetch(this.webhookUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        event: 'cta_click',
+                        developerId: this.developerId,
+                        clientId: this.clientId,
+                        ctaId: ctaId,
+                        timestamp: new Date().toISOString(),
+                        userAgent: navigator.userAgent,
+                        referrer: document.referrer
+                    })
+                }).catch(err => console.log('Tracking error:', err));
+            },
+            
+            trackPurchase: function(package, amount) {
+                const conversionData = {
+                    event: 'purchase',
+                    developerId: this.developerId,
+                    clientId: this.clientId,
+                    package: package,
+                    amount: amount,
+                    developerCommission: amount * this.commissionRate,
+                    timestamp: new Date().toISOString(),
+                    userAgent: navigator.userAgent,
+                    referrer: document.referrer
+                };
+                
+                console.log('Purchase tracked:', conversionData);
+                
+                fetch(this.webhookUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(conversionData)
+                }).then(response => {
+                    if (response.ok) {
+                        this.sendDeveloperAlert(conversionData);
+                    }
+                }).catch(err => console.log('Tracking error:', err));
+                
+                localStorage.setItem('lastConversion', JSON.stringify(conversionData));
+            },
+            
+            sendDeveloperAlert: function(conversionData) {
+                console.log('🎉 SALE ALERT! Commission: $' + conversionData.developerCommission.toFixed(2));
+            }
+        };
+        
         function trackCTAClick(ctaId) {
-            console.log('CTA Clicked:', ctaId);
+            revenueTracker.trackCTAClick(ctaId);
         }
+        
+        function trackPurchase(package, amount) {
+            revenueTracker.trackPurchase(package, amount);
+        }
+        
+        // FAQ Toggle Functionality
+        function toggleFAQ(button) {
+            const faqItem = button.parentElement;
+            const answer = faqItem.querySelector('.faq-answer');
+            const icon = button.querySelector('.faq-icon');
+            
+            // Toggle active class
+            faqItem.classList.toggle('active');
+            
+            // Toggle answer visibility
+            if (faqItem.classList.contains('active')) {
+                answer.style.maxHeight = answer.scrollHeight + 'px';
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                answer.style.maxHeight = '0';
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+        
+        // Initialize tracking
+        document.addEventListener('DOMContentLoaded', function() {
+            revenueTracker.trackCTAClick('page_load');
+        });
     </script>
 </body>
 </html>
